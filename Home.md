@@ -1,1 +1,1 @@
-You can find the documentation at EMA/docs
+You can find the documentation at https://mobilecomputingthbingen.github.io/EMA/
