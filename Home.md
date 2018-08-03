@@ -1,1 +1,1 @@
-Welcome
+You can find the documentation at EMA/docs
